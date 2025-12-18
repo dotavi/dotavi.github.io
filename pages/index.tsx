@@ -6,20 +6,21 @@ export default function Home() {
     <div className={styles.container}>
       <Head>
         <title>Avinash Sewpersadh</title>
-        <meta name="description" content="Avinash Sewpersadh - Portfolio" />
+        <meta name="description" content="Avinash Sewpersadh - Engineer & Creator" />
         <link rel="icon" href="/favicon.ico" />
+        {/* Graffiti-style fonts */}
         <link
-          href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Rubik+Mono+One&display=swap"
           rel="stylesheet"
         />
       </Head>
 
       <main className={styles.main}>
         <h1 className={styles.title}>
-          Hi, I&apos;m Avinash Sewpersadh
+          Avinash Sewpersadh
         </h1>
         <p className={styles.description}>
-          an engineer with a passion for creating innovative solutions.
+          engineer // creator // innovator
         </p>
 
         <div className={styles.links}>
@@ -31,7 +32,7 @@ export default function Home() {
 
       <footer className={styles.footer}>
         <p>
-          &copy; {new Date().getFullYear()} Avinash Sewpersadh - All Rights Reserved
+          &copy; {new Date().getFullYear()} dotavi
         </p>
       </footer>
     </div>
